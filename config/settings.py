@@ -114,8 +114,8 @@ FREEBIES_LOG_LEVEL_CLAIMED = "FULL"  # log level for "Freebie Claimed +X Diamond
 
 # Post-claim: close the menu
 FREEBIES_CLOSE_TEMPLATE = "close_menu.png"
-FREEBIES_CLOSE_ROI = (3, 1472, 898, 1547)
-FREEBIES_POST_CLAIM_DELAY_S = 1.0   # wait after claim before searching close button
+FREEBIES_CLOSE_ROI = (3, 1472, 898, 1555)
+FREEBIES_POST_CLAIM_DELAY_S = 1.5   # wait after claim before searching close button
 
 # ========= Lootbug feature =========
 # A "Lootbug" can spawn in-game; clicking it grants a temporary buff or gems.
